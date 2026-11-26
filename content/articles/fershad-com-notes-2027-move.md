@@ -1,0 +1,22 @@
+---
+title: "On the move in 2027"
+date: 2026-11-26T00:00:00.000Z
+source: "Fershad Irani"
+language: "en"
+link: "https://fershad.com/notes/2027-move/"
+description: "Life update: 2027年に私は日本に移住する。  In 2027, my partner and I will be relocating to Japan for some time. We're both excited about the change, and the chance to reset life a bit.  We'll be based in the Kansai region (think Osaka, Kyoto, Kobe for reference), though I absolutely expect to be making it to di..."
+guid: "https://fershad.com/notes/2027-move/"
+categories:
+  - "web sustainability"
+  - "performance"
+  - "green web"
+draft: false
+---
+
+Life update: 2027年に私は日本に移住する。
+
+In 2027, my partner and I will be relocating to Japan for some time. We're both excited about the change, and the chance to reset life a bit.
+
+We'll be based in the Kansai region (think Osaka, Kyoto, Kobe for reference), though I absolutely expect to be making it to different parts of the country either as a tourist or for Touch during our time there.
+
+I will continue to work on tech sustainability and am super keen to meet with others around Japan who are either working on the topic directly or tangentially. Likewise, I'd love to continue spreading the word about sustainable technology to individuals or organisations who might be curious on what they can do with their own tech estates. So you're in Japan, or know people there, please do reach out and connect!
